@@ -13,6 +13,5 @@ Asset Generation is serving images and models to applications that need them. Th
 Web Page for describing and showing users how to use / get Mea-Ola.
 
 For Next Meeting:
-- Draw Wireframes of the different views (logging in, the chrome extension, getting to the applications/games)
-- Prioritize the features list (this one: https://github.com/mea-ola/process/wiki/Features) 
-- 
+- Draw Wireframes of the different views (logging in, the chrome extension, getting to the applications/games)  
+- Prioritize the features list (this one: https://github.com/mea-ola/process/wiki/Features)
